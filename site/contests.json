@@ -1,6 +1,6 @@
 {
   "reviewedOn": "2026-12-20",
-  "checkedAt": "2026-12-30T15:39:39+09:00",
+  "checkedAt": "2026-12-31T15:42:34+09:00",
   "sources": [
     {
       "id": "db",
@@ -9,7 +9,7 @@
       "url": "https://www.dbifc.co.kr/fec/fecInfo/fecNotice/fecNotice",
       "official": true,
       "state": "ready",
-      "lastSuccess": "2026-12-30T15:39:39+09:00"
+      "lastSuccess": "2026-12-31T15:42:34+09:00"
     },
     {
       "id": "dbfoundation",
@@ -18,7 +18,7 @@
       "url": "https://www.dbfoundation.or.kr/news/notice/notice",
       "official": true,
       "state": "ready",
-      "lastSuccess": "2026-12-30T15:39:39+09:00"
+      "lastSuccess": "2026-12-31T15:42:34+09:00"
     },
     {
       "id": "kfif",
@@ -28,7 +28,7 @@
       "scope": "홈의 공지·공모 게시물",
       "official": true,
       "state": "ready",
-      "lastSuccess": "2026-12-30T15:39:39+09:00"
+      "lastSuccess": "2026-12-31T15:42:34+09:00"
     },
     {
       "id": "mirae-foundation",
@@ -51,7 +51,7 @@
       "feed": "https://www.bok.or.kr/portal/bbs/B0000502/news.rss?menuNo=201265",
       "official": true,
       "state": "ready",
-      "lastSuccess": "2026-12-30T15:39:39+09:00"
+      "lastSuccess": "2026-12-31T15:42:34+09:00"
     },
     {
       "id": "cfa",
@@ -59,7 +59,7 @@
       "url": "https://cfasocietykorea.org/notice/",
       "official": true,
       "state": "ready",
-      "lastSuccess": "2026-12-30T15:39:39+09:00"
+      "lastSuccess": "2026-12-31T15:42:34+09:00"
     },
     {
       "id": "ifpk",
@@ -67,7 +67,7 @@
       "url": "https://www.ifpk.org/?mnu_usn=67",
       "official": true,
       "state": "ready",
-      "lastSuccess": "2026-12-30T15:39:39+09:00"
+      "lastSuccess": "2026-12-31T15:42:34+09:00"
     },
     {
       "id": "cfe",
@@ -75,7 +75,7 @@
       "url": "https://www.cfe.org/bbs/bbsList.php?cid=notice&jkouttype=external&pn=1",
       "official": true,
       "state": "ready",
-      "lastSuccess": "2026-12-30T15:39:39+09:00"
+      "lastSuccess": "2026-12-31T15:42:34+09:00"
     },
     {
       "id": "fss",
@@ -83,7 +83,7 @@
       "url": "https://www.fss.or.kr/edu/bbs/B0000269/list.do?menuNo=300062",
       "official": true,
       "state": "ready",
-      "lastSuccess": "2026-12-30T15:39:39+09:00"
+      "lastSuccess": "2026-12-31T15:42:34+09:00"
     },
     {
       "id": "kofia",
@@ -99,7 +99,7 @@
       "url": "https://www.thinkcontest.com/thinkgood/index.do",
       "scope": "홈의 공개 추천 공고",
       "state": "ready",
-      "lastSuccess": "2026-12-30T15:39:39+09:00"
+      "lastSuccess": "2026-12-31T15:42:34+09:00"
     },
     {
       "id": "linkareer",
@@ -107,7 +107,7 @@
       "group": "공모전 플랫폼",
       "url": "https://linkareer.com/list/contest",
       "state": "ready",
-      "lastSuccess": "2026-12-30T15:39:39+09:00"
+      "lastSuccess": "2026-12-31T15:42:34+09:00"
     },
     {
       "id": "wevity",
@@ -115,7 +115,7 @@
       "group": "공모전 플랫폼",
       "url": "https://www.wevity.com/?c=find&s=1",
       "state": "ready",
-      "lastSuccess": "2026-12-30T15:39:39+09:00"
+      "lastSuccess": "2026-12-31T15:42:34+09:00"
     },
     {
       "id": "young",
@@ -124,7 +124,7 @@
       "url": "https://www.allforyoung.com/posts/contest",
       "scope": "공개 공모전 목록 최근 3페이지",
       "state": "ready",
-      "lastSuccess": "2026-12-30T15:39:39+09:00"
+      "lastSuccess": "2026-12-31T15:42:34+09:00"
     },
     {
       "id": "gcontest",
@@ -132,7 +132,7 @@
       "group": "공모전 플랫폼",
       "url": "https://gcontest.co.kr/",
       "state": "ready",
-      "lastSuccess": "2026-12-30T15:39:39+09:00"
+      "lastSuccess": "2026-12-31T15:42:34+09:00"
     },
     {
       "id": "kiwoom",
@@ -142,7 +142,7 @@
       "scope": "AI 트레이딩 에이전트 해커톤",
       "official": true,
       "state": "ready",
-      "lastSuccess": "2026-12-30T15:39:39+09:00"
+      "lastSuccess": "2026-12-31T15:42:34+09:00"
     },
     {
       "id": "db-gaps",
